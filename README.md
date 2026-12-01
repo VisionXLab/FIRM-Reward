@@ -27,7 +27,7 @@
 <p align="center">
   <strong>[Image Generation & Edit] Trust Your Critic: Robust Reward Modeling and Reinforcement Learning for Faithful Image Editing and Generation</strong>
   <br>
-  <strong>[Video Generation] FIRM-Video: Check Before You Score for Reliable Text-to-Video Reward Modeling</strong>
+  <strong>[Video Generation] FIRM-Video: Check Before You Score for Reliable Text-to-Video Reward Modeling (AAAI'27)</strong>
 </p>
 
 
@@ -178,7 +178,7 @@ python FIRM-Bench-Gen/vllm_infer.py \
   --api-url xxxxx
 ```
 
-#### MAE Calculation
+#### Metric Calculation
 ```python
 python FIRM-Bench-Gen/gen_mae.py \
   --gt FIRM-Bench-Gen/result/human_bench_v1.jsonl \
@@ -196,7 +196,7 @@ python FIRM-Bench-Edit/vllm_infer.py \
   --api-url xxxxx
 ```
 
-#### MAE Calculation
+#### Metric Calculation
 ```python
 python FIRM-Bench-Edit/edit_mae.py \
   --gt FIRM-Bench-Edit/result/human_bench_v1.jsonl \
